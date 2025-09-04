@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merged Website Clean</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    /* Navbar */
+    nav {
+      width: 100%;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-sizing: border-box;
+      background-color: #fff7f7;
+      border-bottom: 1px solid #eee;
+    }
+    nav .logo {
+      font-weight: bold;
+      color: #6366f1;
+      font-size: 20px;
+    }
+    nav .signup-btn {
+      background-color: #6366f1;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.3s;
+    }
+    nav .signup-btn:hover {
+      background-color: #4f46e5;
+    }
+
+    /* Hero */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 20px;
+      color: #000000;
+    }
+    .hero p {
+      font-size: 16px;
+      color: #444;
+      margin-bottom: 30px;
+      max-width: 500px;
+    }
+    .hero .hero-btn {
+      background-color: #6366f1;
+      color: #ffffff;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+    .hero .hero-btn:hover {
+      background-color: #4f46e5;
+    }
+
+    /* Side Section */
+    .side-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 20px;
+      gap: 40px;
+    }
+    .side-section .text {
+      flex: 1;
+      min-width: 280px;
+      max-width: 500px;
+      text-align: left;
+    }
+    .side-section h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #000000;
+    }
+    .side-section p {
+      font-size: 16px;
+      color: #444;
+      margin-bottom: 20px;
+    }
+    .side-section .launch-btn {
+      background-color: #6366f1;
+      color: #ffffff;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+    .side-section .launch-btn:hover {
+      background-color: #4f46e5;
+    }
+    .side-section .image {
+      flex: 1;
+      min-width: 280px;
+      max-width: 500px;
+    }
+    .side-section .image img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    /* Productive Users */
+    .stats-section {
+      background-color: #f5f5ff;
+      text-align: center;
+      padding: 60px 20px;
+      border-radius: 16px;
+      margin: 60px 20px;
+    }
+    .stats-section h2 {
+      font-size: 22px;
+      margin-bottom: 40px;
+      color: #000000;
+    }
+    .stats-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+    .stat {
+      text-align: center;
+    }
+    .stat h3 {
+      font-size: 32px;
+      color: #6366f1;
+      margin-bottom: 10px;
+    }
+    .stat p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Reviews */
+    .reviews {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .reviews h2 {
+      font-size: 24px;
+      margin-bottom: 40px;
+      color: #000000;
+    }
+    .review-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .review-card {
+      background: #ffffff;
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 20px;
+      width: 280px;
+      text-align: left;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .review-card .stars {
+      color: gold;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .review-card h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #000000;
+    }
+    .review-card p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .review-footer {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .review-footer img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+    }
+    .review-footer .info {
+      font-size: 12px;
+      color: #777;
+    }
+
+    /* Focus Section */
+    .focus {
+      background: white;
+      border-radius: 15px;
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: 60px auto;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .focus h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+    .focus p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .focus button {
+      margin-top: 15px;
+      padding: 12px 25px;
+      background: #4a4fff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    /* Contact Section */
+    .contact {
+      background: #eef0ff;
+      padding: 60px 20px;
+    }
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      max-width: 1000px;
+      margin: auto;
+      gap: 40px;
+      align-items: center;
+    }
+    .contact h2 {
+      font-size: 36px;
+      font-weight: bold;
+      line-height: 1.2;
+      text-align: left;
+    }
+    form {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+    form button {
+      width: 100%;
+      padding: 12px;
+      background: #4a4fff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    footer h1{
+    color: #4a4fff;
+    text-align: center;
+    font-size: 5.5rem;
+   }
+   footer p{
+    color: #777;
+    text-align: center;
+   } footer li{
+    color: #777;
+    text-align: center;
+    text-decoration: none;
+   }
+   footer div{
+    display: flex ;
+    gap: 20px;
+    justify-content: center;
+   }
+   
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">LOGO</div>
+    <button class="signup-btn">Sign Up</button>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Cool Bright UI Template for <br> Webflow Agencies!</h1>
+    <p>A clean and modern bright design that helps your brand stand out.</p>
+    <button class="hero-btn">Stay Focused</button>
+  </div>
+
+  <!-- SIDE SECTION -->
+  <div class="side-section">
+    <div class="text">
+      <h2>See It in Action</h2>
+      <p>Explore the live preview and imagine your brand in this fresh new look.</p>
+      <button class="launch-btn">Launch Live Preview</button>
+    </div>
+    <div class="image">
+      <img src="Assets/wc-mini.png" alt="">
+    </div>
+  </div>
+
+  <!-- Productive Users -->
+  <div class="stats-section">
+    <h2>Joined Thousands of Productive Users</h2>
+    <div class="stats-container">
+      <div class="stat"><h3>50K</h3><p>Active Users</p></div>
+      <div class="stat"><h3>2M+</h3><p>Focus Sessions</p></div>
+      <div class="stat"><h3>95%</h3><p>Satisfaction Rate</p></div>
+    </div>
+  </div>
+
+  <!-- Reviews -->
+  <div class="reviews">
+    <h2>What our users say</h2>
+    <div class="review-container">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <h3>Loved by Designers</h3>
+        <p>This template instantly leveled up our presence.” – Studio Vertex</p>
+        <div class="review-footer">
+          <img src="Assets/a.png" alt="">
+          <div class="info">Reviewer name <br> Date</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <h3>Loved by Designers</h3>
+        <p>This template instantly leveled up our presence.” – Studio Vertex</p>
+        <div class="review-footer">
+          <img src="Assets/avatar.png" alt="">
+          <div class="info">Reviewer name <br> Date</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <h3>Loved by Designers</h3>
+        <p>This template instantly leveled up our presence.” – Studio Vertex</p>
+        <div class="review-footer">
+          <img src="Assets/avatar.png" alt="">
+          <div class="info">Reviewer name <br> Date</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Focus Section -->
+  <section class="focus">
+    <h2>Ready to focus better</h2>
+    <p>This template instantly leveled up our presence.” – Studio Vertex</p>
+    <button>Get Started Free</button>
+    <img src="Assets/wc-big.png" alt="Focus Section Image">
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <div class="contact-container">
+      <div><h2>Let’s Get in<br>Touch</h2></div>
+      <div>
+        <form>
+          <label>Email</label><input type="email" placeholder="example@email.com">
+          <label>Name</label><input type="text" placeholder="full name">
+          <label>Message</label><textarea rows="4" placeholder="write your message..."></textarea>
+          <button type="submit">Get in Touch</button>
+        </form>
+      </div>
+    </div>
+  </section>
+    <footer>
+    <h1 id="logo">LOGO</h1>
+    <p>Ready to elevate your online presence? Contact us today to discuss <br> your project and discover how we can bring your vision to life.</p>
+    <div>
+        <p>Home</p>
+        <p>Contect</p>
+        <p>How it Works</p>
+        <p>Services</p>
+   </div>
+    
+  </footer>
+
+</body>
+</html>
+
+
+
